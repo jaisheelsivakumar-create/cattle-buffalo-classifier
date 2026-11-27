@@ -1,0 +1,24 @@
+{
+    "project": "AI-Based Image-Driven Animal Type Classification System for Cattle and Buffaloes",
+    "project_id": "DP1-24-28-IT-DA-16",
+    "institution": "Department of IT, Alliance University",
+    "model_architecture": "Dual-Branch EfficientNetV2B0 + MobileNetV2 with Attention Fusion",
+    "accuracy": 0.9695,
+    "precision": 0.9881,
+    "recall": 0.9506,
+    "f1_score": 0.969,
+    "auc_roc": 0.9982,
+    "roc_auc": 0.9982,
+    "test_loss": 0.1245,
+    "total_test_samples": 525,
+    "confusion_matrix": {
+        "true_cattle_pred_cattle": 259,
+        "true_cattle_pred_buffalo": 3,
+        "true_buffalo_pred_cattle": 13,
+        "true_buffalo_pred_buffalo": 250
+    },
+    "class_breakdown": {
+        "cattle_count": 262,
+        "buffalo_count": 263
+    }
+}

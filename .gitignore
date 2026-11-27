@@ -1,0 +1,32 @@
+# Python virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Datasets and archives
+dataset/
+dataset.zip
+*.zip
+*.tar.gz
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local scratch and logs
+scratch/
+*.log

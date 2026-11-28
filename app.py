@@ -220,6 +220,16 @@ with st.sidebar:
         - **Target Conv Layer:** `mobilenetv2_1.00_224`
         """)
 
+    with st.expander("Project & Academic Metadata", expanded=False):
+        st.markdown("""
+        - **Project ID:** DP1-24-28-IT-DA-16
+        - **Institution:** Alliance University, Bengaluru
+        - **Department:** Department of Information Technology
+        - **Faculty Mentor:** Dr. Gokul Rajan Venkadachalam
+        - **Batch:** B.Tech IT (2024–2028)
+        - **Student Team:** Team DA-16
+        """)
+
 
 
     with st.expander("Explainability Controls", expanded=False):
